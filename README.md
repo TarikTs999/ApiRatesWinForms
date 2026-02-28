@@ -47,7 +47,7 @@ The project follows a simple layered structure:
 - Models → ExchangeRateResponse, TestResult
 
 Business logic is separated from the UI, allowing reuse and easier extension.
-X
+
 ---
 ## ▶ How to Run
 1. Clone repository
