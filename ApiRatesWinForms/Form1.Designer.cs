@@ -43,7 +43,7 @@
             btnGetRate.BackColor = Color.SkyBlue;
             btnGetRate.BackgroundImageLayout = ImageLayout.Stretch;
             btnGetRate.Font = new Font("Sitka Heading", 12F, FontStyle.Regular, GraphicsUnit.Point, 204);
-            btnGetRate.Location = new Point(60, 45);
+            btnGetRate.Location = new Point(137, 79);
             btnGetRate.Name = "btnGetRate";
             btnGetRate.Size = new Size(114, 52);
             btnGetRate.TabIndex = 0;
@@ -54,7 +54,7 @@
             // lblRate
             // 
             lblRate.AutoSize = true;
-            lblRate.Location = new Point(224, 66);
+            lblRate.Location = new Point(246, 45);
             lblRate.Name = "lblRate";
             lblRate.Size = new Size(17, 15);
             lblRate.TabIndex = 1;
@@ -65,7 +65,7 @@
             // 
             cmbBase.FormattingEnabled = true;
             cmbBase.Items.AddRange(new object[] { "USD", "EUR", "PLN" });
-            cmbBase.Location = new Point(60, 117);
+            cmbBase.Location = new Point(82, 37);
             cmbBase.Name = "cmbBase";
             cmbBase.Size = new Size(114, 23);
             cmbBase.TabIndex = 2;
@@ -74,10 +74,11 @@
             // lstLog
             // 
             lstLog.FormattingEnabled = true;
-            lstLog.Location = new Point(12, 161);
+            lstLog.Location = new Point(82, 137);
             lstLog.Name = "lstLog";
             lstLog.Size = new Size(229, 94);
             lstLog.TabIndex = 3;
+            lstLog.SelectedIndexChanged += lstLog_SelectedIndexChanged;
             // 
             // timer1
             // 
@@ -86,9 +87,9 @@
             // 
             // btnAuto
             // 
-            btnAuto.Location = new Point(99, 285);
+            btnAuto.Location = new Point(152, 248);
             btnAuto.Name = "btnAuto";
-            btnAuto.Size = new Size(75, 23);
+            btnAuto.Size = new Size(89, 23);
             btnAuto.TabIndex = 4;
             btnAuto.Text = "Auto: OFF";
             btnAuto.UseVisualStyleBackColor = true;
@@ -96,7 +97,7 @@
             // 
             // btnRunTests
             // 
-            btnRunTests.Location = new Point(248, 285);
+            btnRunTests.Location = new Point(152, 277);
             btnRunTests.Name = "btnRunTests";
             btnRunTests.Size = new Size(89, 34);
             btnRunTests.TabIndex = 5;
@@ -109,7 +110,7 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(255, 255, 192);
-            ClientSize = new Size(378, 360);
+            ClientSize = new Size(378, 323);
             Controls.Add(btnRunTests);
             Controls.Add(btnAuto);
             Controls.Add(lstLog);

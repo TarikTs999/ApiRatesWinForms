@@ -11,7 +11,13 @@ namespace ApiRatesWinForms
         {
             InitializeComponent();
             this.Shown += async (s, e) => await LoadRate();
+
+            Logger.OnLog += (message) =>
+            {
+                lstLog.Items.Insert(0, message);
+            };
         }
+       
         private async Task LoadRate()
         {
             btnGetRate.Enabled = false;
@@ -78,9 +84,25 @@ namespace ApiRatesWinForms
 
             btnAuto.Text = timer1.Enabled ? "Auto: ON" : "Auto: OFF";
         }
+        private void WriteTestSummary(List<TestResult> results)
+        {
+            int total = results.Count;
+            int passed = results.Count(t => t.Passed);
+            int failed = total - passed;
+
+            string report =
+                "===== TEST RUN SUMMARY =====\n" +
+                $"Time: {DateTime.Now:HH:mm:ss}\n\n" +
+                $"Total: {total}\n" +
+                $"Passed: {passed}\n" +
+                $"Failed: {failed}\n" +
+                "============================\n\n";
+
+            File.AppendAllText("test_report.txt", report);
+        }
         private async void btnRunTests_Click(object sender, EventArgs e)
         {
-            lstLog.Items.Insert(0, "----- RUNNING TESTS -----");
+            Logger.Log("----- RUNNING TESTS -----");
 
             var suite = new ApiTestSuite();
 
@@ -88,6 +110,12 @@ namespace ApiRatesWinForms
 
             int passed = results.Count(t => t.Passed);
             int failed = results.Count(t => !t.Passed);
+
+            Logger.Log($"PASSED: {passed}, FAILED: {failed}");
+
+            WriteTestSummary(results);
+
+            Logger.Log("RUN FINISHED");
 
             foreach (var test in results)
             {
@@ -101,5 +129,11 @@ namespace ApiRatesWinForms
             lstLog.Items.Insert(0, $"PASSED: {passed}");
             lstLog.Items.Insert(0, $"FAILED: {failed}");
         }
+
+        private void lstLog_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
     }
 }
