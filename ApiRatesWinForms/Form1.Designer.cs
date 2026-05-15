@@ -40,7 +40,7 @@
             // 
             // btnGetRate
             // 
-            btnGetRate.BackColor = Color.SkyBlue;
+            btnGetRate.BackColor = Color.FromArgb(255, 255, 128);
             btnGetRate.BackgroundImageLayout = ImageLayout.Stretch;
             btnGetRate.Font = new Font("Sitka Heading", 12F, FontStyle.Regular, GraphicsUnit.Point, 204);
             btnGetRate.Location = new Point(137, 79);
@@ -109,7 +109,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(255, 255, 192);
+            BackColor = Color.FromArgb(84, 172, 190);
             ClientSize = new Size(378, 323);
             Controls.Add(btnRunTests);
             Controls.Add(btnAuto);
