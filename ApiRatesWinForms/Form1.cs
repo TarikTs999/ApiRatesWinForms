@@ -59,7 +59,10 @@ namespace ApiRatesWinForms
                 string time = DateTime.Now.ToString("HH:mm:ss");
                 lstLog.Items.Insert(0, $"{time} | ПОМИЛКА: {ex.Message}");
             }
-            btnGetRate.Enabled = true;
+            finally
+            {
+                btnGetRate.Enabled = true;
+            }
 
         }
 
