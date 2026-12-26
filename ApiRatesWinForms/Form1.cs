@@ -10,6 +10,8 @@ namespace ApiRatesWinForms
         public Form1()
         {
             InitializeComponent();
+            cmbBase.SelectedIndex = 0; 
+
             this.Shown += async (s, e) => await LoadRate();
 
             Logger.OnLog += (message) =>

@@ -63,13 +63,13 @@
             // 
             // cmbBase
             // 
+            cmbBase.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbBase.FormattingEnabled = true;
             cmbBase.Items.AddRange(new object[] { "USD", "EUR", "PLN" });
             cmbBase.Location = new Point(82, 37);
             cmbBase.Name = "cmbBase";
             cmbBase.Size = new Size(114, 23);
             cmbBase.TabIndex = 2;
-            cmbBase.Text = "USD";
             // 
             // lstLog
             // 
