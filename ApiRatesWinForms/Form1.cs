@@ -50,7 +50,7 @@ namespace ApiRatesWinForms
                 double uahRate = data.rates["UAH"];
                 lblRate.Text = $"1 {baseCurrency} → {uahRate:0.00} UAH";
                 string time = DateTime.Now.ToString("HH:mm:ss");
-                lstLog.Items.Insert(0, $"{time} | 1 USD → {uahRate:0.00} UAH");
+                lstLog.Items.Insert(0, $"{time} | {baseCurrency} → {uahRate:0.00} UAH");
             }
             catch (Exception ex)
             {
