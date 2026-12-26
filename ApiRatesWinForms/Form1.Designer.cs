@@ -43,11 +43,11 @@
             btnGetRate.BackColor = Color.FromArgb(255, 255, 128);
             btnGetRate.BackgroundImageLayout = ImageLayout.Stretch;
             btnGetRate.Font = new Font("Sitka Heading", 12F, FontStyle.Regular, GraphicsUnit.Point, 204);
-            btnGetRate.Location = new Point(137, 79);
+            btnGetRate.Location = new Point(125, 76);
             btnGetRate.Name = "btnGetRate";
-            btnGetRate.Size = new Size(114, 52);
+            btnGetRate.Size = new Size(138, 42);
             btnGetRate.TabIndex = 0;
-            btnGetRate.Text = " btnGetRate";
+            btnGetRate.Text = " Отримати курс";
             btnGetRate.UseVisualStyleBackColor = false;
             btnGetRate.Click += btnGetRate_Click;
             // 

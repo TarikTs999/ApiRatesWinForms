@@ -78,9 +78,8 @@ namespace ApiRatesWinForms
         }
         private async void timer1_Tick(object sender, EventArgs e)
         {
-            timer1.Enabled = false;
+            if (!btnGetRate.Enabled) return; 
             await LoadRate();
-            timer1.Enabled = true;
         }
 
         private void btnAuto_Click(object sender, EventArgs e)
