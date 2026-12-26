@@ -8,7 +8,7 @@ namespace ApiRatesWinForms
         {
             var results = new List<TestResult>();
 
-            string url = $"https://api.exchangerate-api.com/v4/latest/{baseCurrency}";
+            string url = $"{ApiConfig.BaseUrl}{baseCurrency}";
 
             using HttpClient client = new HttpClient();
 
@@ -77,12 +77,11 @@ namespace ApiRatesWinForms
                     });
                 }
 
-                // Intentional fail
                 results.Add(new TestResult
                 {
-                    TestName = "Intentional failure test",
-                    Passed = false,
-                    Message = "This test is intentionally broken"
+                    TestName = "Result is success",
+                    Passed = data?.result == "success",
+                    Message = data?.result == "success" ? "OK" : $"result = {data?.result}"
                 });
             }
             catch (Exception ex)

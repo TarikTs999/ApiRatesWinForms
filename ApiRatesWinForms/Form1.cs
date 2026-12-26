@@ -24,7 +24,7 @@ namespace ApiRatesWinForms
         {
             btnGetRate.Enabled = false;
             string baseCurrency = cmbBase.Text;
-            string url = $"https://open.er-api.com/v6/latest/{baseCurrency}";
+            string url = $"{ApiConfig.BaseUrl}{baseCurrency}";
             using HttpClient client = new HttpClient();
 
             try

@@ -21,7 +21,7 @@ The application performs the following checks:
 1. Response object is not null
 2. Rates collection is not null
 3. Specific currency (UAH) exists in response
-4. Intentional negative test (for demonstration)
+4. API result status is "success"
 
 Each test returns:
 - Test name
