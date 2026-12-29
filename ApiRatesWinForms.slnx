@@ -2,5 +2,6 @@
   <Folder Name="/Solution Items/">
     <File Path="README.md" />
   </Folder>
+  <Project Path="ApiRatesWinForms.Tests/ApiRatesWinForms.Tests.csproj" />
   <Project Path="ApiRatesWinForms/ApiRatesWinForms.csproj" />
 </Solution>
