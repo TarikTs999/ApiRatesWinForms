@@ -22,6 +22,8 @@ The application performs the following checks:
 2. Rates collection is not null
 3. Specific currency (UAH) exists in response
 4. API result status is "success"
+5. 7 NUnit test cases for response parsing. They run without internet.
+dotnet test ApiRatesWinForms.slnx
 
 Each test returns:
 - Test name
